@@ -194,9 +194,9 @@ def create_audio_visualizer(
 # ─────────────────────────────────────────────────────────────────────────────
 if __name__ == "__main__":
     if len(sys.argv) < 2:
-        print("Usage: python audio_visualizer.py <input.mp3> [output.mp4]")
+        print("Usage: python audio_visualizer_generate_wave_from_audio.py <input.mp3> [output.mp4]")
         print("\nExample:")
-        print("  python audio_visualizer.py my_song.mp3 visualizer.mp4")
+        print("  python audio_visualizer_generate_wave_from_audio.py my_song.mp3 visualizer.mp4")
         sys.exit(1)
 
     input_file = sys.argv[1]
